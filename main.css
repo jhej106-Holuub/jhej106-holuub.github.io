@@ -6,9 +6,10 @@
   gap: 10px;
   width: 50%;
   background-color: rgb(255, 145, 0);
+  height: 50px;
 }
 
-.a1main {
+.h1main {
   display: flex;
   justify-content: center;
   align-items: center;
