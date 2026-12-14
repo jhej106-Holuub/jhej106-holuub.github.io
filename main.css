@@ -4,6 +4,8 @@
   align-items: center;
   border-radius: 10px;
   gap: 10px;
+  width: 50%;
+  color: rgb(255, 145, 0);
 }
 
 .a1main {
