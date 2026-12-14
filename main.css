@@ -1,17 +1,54 @@
-.divMain {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-inline:  auto;
-  border-radius: 10px;
-  gap: 10px;
-  width: 50%;
-  background-color: rgb(255, 145, 0);
-  height: 50px;
+.divVeVyrobe {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-inline: auto;
+    border-radius: 10px;
+    gap: 10px;
+    width: 50%;
+    background-color: rgb(255, 145, 0);
+    border-color: rgb(209, 119, 0);
+    border-style: solid;
+    border-width: 5px;
+    height: 80px;
+    gap: 25px;
+    margin-top: 25px;
 }
 
 .h1main {
+    display: flex;
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    font-weight: bold;
+    align-items: center;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
+}
+
+.divImgUnderConstruction {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    border-radius: 10px;
+    border-color: rgb(128, 128, 128);
+    border-style: solid;
+    border-width: 5px;
+    margin-top: 10px;
+}
+
+.byJhej {
+    margin-top: auto;
+    padding: 16px 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
 }
