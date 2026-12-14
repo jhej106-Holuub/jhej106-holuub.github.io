@@ -1,0 +1,12 @@
+.divMain {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  corner-radius: 10px;
+}
+
+.a1main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
